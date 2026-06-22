@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>kasapdev — Front-End Developer</title>
+<meta name="description" content="kasapdev — front-end developer crafting premium, lightweight web experiences with zero dependencies.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===================== NAVBAR ===================== -->
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="#top" class="brand nav__brand" aria-label="kasapdev home">
+      <span class="logo" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+      </span>
+      <span>kasapdev</span>
+    </a>
+
+    <nav class="nav__links" id="navLinks" aria-label="Primary">
+      <a href="#about" class="nav__link">About</a>
+      <a href="#projects" class="nav__link">Projects</a>
+      <a href="#skills" class="nav__link">Skills</a>
+      <a href="#contact" class="nav__link">Contact</a>
+    </nav>
+
+    <div class="nav__actions">
+      <button class="btn btn--icon btn--ghost" data-theme-toggle aria-label="Toggle dark / light theme" title="Toggle theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button class="btn btn--icon btn--ghost nav__burger" id="burger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="drawer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== MOBILE DRAWER ===================== -->
+<div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Mobile navigation">
+  <div class="drawer__head">
+    <span class="brand"><span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>kasapdev</span>
+    <button class="btn btn--icon btn--ghost" id="drawerClose" aria-label="Close navigation menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+  <nav class="drawer__links" aria-label="Mobile primary">
+    <a href="#about" class="drawer__link">About</a>
+    <a href="#projects" class="drawer__link">Projects</a>
+    <a href="#skills" class="drawer__link">Skills</a>
+    <a href="#contact" class="drawer__link">Contact</a>
+  </nav>
+  <a class="btn btn--primary btn--block" href="https://github.com/kasapdev" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.3-1.7-1.3-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.78 1.2 1.78 1.2 1.03 1.78 2.7 1.27 3.36.97.1-.75.4-1.27.73-1.56-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.41-5.27 5.69.41.36.78 1.07.78 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+    GitHub
+  </a>
+</aside>
+
+<main id="top">
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="container hero__inner">
+      <div class="hero__copy">
+        <span class="hero__eyebrow rise">
+          <span class="hero__pulse"></span> Available for new projects
+        </span>
+        <h1 class="hero__title rise">I build <span class="gradient-text">tools</span> people actually use.</h1>
+        <p class="hero__sub rise">Front-end developer crafting premium web experiences with zero dependencies.</p>
+        <div class="hero__cta rise">
+          <a href="#projects" class="btn btn--primary" data-scroll>
+            View Projects
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="https://github.com/kasapdev" target="_blank" rel="noopener" class="btn btn--ghost">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.3-1.7-1.3-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.78 1.2 1.78 1.2 1.03 1.78 2.7 1.27 3.36.97.1-.75.4-1.27.73-1.56-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.41-5.27 5.69.41.36.78 1.07.78 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+
+      <!-- Floating code snippet card -->
+      <div class="hero__code glass rise" aria-hidden="true">
+        <div class="code__bar">
+          <span class="code__dots"><i></i><i></i><i></i></span>
+          <span class="code__file mono">ship.js</span>
+        </div>
+        <pre class="code__body mono"><span class="ln">1</span> <span class="c-kw">const</span> <span class="c-fn">build</span> = (idea) => {
+<span class="ln">2</span>   <span class="c-kw">return</span> idea
+<span class="ln">3</span>     .<span class="c-fn">make</span>(<span class="c-str">'fast'</span>)
+<span class="ln">4</span>     .<span class="c-fn">make</span>(<span class="c-str">'beautiful'</span>)
+<span class="ln">5</span>     .<span class="c-fn">ship</span>({ deps: <span class="c-num">0</span> });
+<span class="ln">6</span> };</pre>
+      </div>
+    </div>
+
+    <a href="#about" class="hero__scroll" data-scroll aria-label="Scroll to About section">
+      <span class="hero__mouse"><span class="hero__wheel"></span></span>
+      <span class="hero__scroll-text">Scroll</span>
+    </a>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="section" id="about">
+    <div class="container">
+      <header class="section__head reveal">
+        <span class="section__kicker">01 — About</span>
+        <h2 class="section__title">About Me</h2>
+      </header>
+
+      <div class="about__grid">
+        <div class="about__copy reveal">
+          <p>I'm <strong>kasapdev</strong>, a self-taught front-end developer who builds lightweight, fast, and genuinely beautiful web tools. I care about the details most people skip — the easing curve on a hover, the empty state, the keyboard shortcut that saves a click.</p>
+          <p>My philosophy is simple: <strong>zero frameworks, zero dependencies, maximum quality.</strong> Every project I ship is hand-built with vanilla HTML, CSS, and JavaScript — no bundlers, no runtime bloat, just clean code that loads instantly and works everywhere.</p>
+          <p>If a tool can be useful, accessible, and fast at the same time, that's the bar. Nothing less ships.</p>
+        </div>
+
+        <div class="about__stats reveal">
+          <div class="stat glass">
+            <div class="stat__num gradient-text">12</div>
+            <div class="stat__label">Projects</div>
+          </div>
+          <div class="stat glass">
+            <div class="stat__num gradient-text">100%</div>
+            <div class="stat__label">Vanilla JS</div>
+          </div>
+          <div class="stat glass">
+            <div class="stat__num gradient-text">0</div>
+            <div class="stat__label">Dependencies</div>
+          </div>
+          <div class="stat glass">
+            <div class="stat__num gradient-text">MIT</div>
+            <div class="stat__label">Open Source</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <header class="section__head reveal">
+        <span class="section__kicker">02 — Work</span>
+        <h2 class="section__title">Featured Projects</h2>
+        <p class="section__lead">Twelve production-quality web tools — each one standalone, dependency-free, and shipped.</p>
+      </header>
+
+      <div class="projects" id="projectGrid" aria-label="Featured projects"></div>
+
+      <div class="projects__more reveal">
+        <a class="btn btn--ghost" href="https://github.com/kasapdev" target="_blank" rel="noopener">
+          View all on GitHub
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section class="section" id="skills">
+    <div class="container">
+      <header class="section__head reveal">
+        <span class="section__kicker">03 — Stack</span>
+        <h2 class="section__title">Tech Stack</h2>
+        <p class="section__lead">The tools I reach for daily — and the principles that guide how I use them.</p>
+      </header>
+
+      <div class="skills__wrap">
+        <div class="skills reveal" id="skillGrid"></div>
+
+        <div class="focus glass reveal">
+          <h3 class="focus__title">What I focus on</h3>
+          <ul class="focus__list">
+            <li><span class="focus__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span><div><strong>Performance</strong><span>Instant loads, no jank, tiny payloads.</span></div></li>
+            <li><span class="focus__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg></span><div><strong>Accessibility</strong><span>Semantic, keyboard-first, screen-reader friendly.</span></div></li>
+            <li><span class="focus__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span><div><strong>Clean code</strong><span>Readable, modular, and well-commented.</span></div></li>
+            <li><span class="focus__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41 13.42 20.6a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><circle cx="7" cy="7" r="1.4" fill="currentColor"/></svg></span><div><strong>Zero dependencies</strong><span>No frameworks, no supply-chain risk.</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="contact glass reveal">
+        <span class="section__kicker">04 — Contact</span>
+        <h2 class="contact__title">Get in Touch</h2>
+        <p class="contact__copy">Have a project in mind or just want to say hi? I am always open to new ideas.</p>
+        <div class="contact__cta">
+          <a class="btn btn--primary" href="https://github.com/kasapdev" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.3-1.7-1.3-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.78 1.2 1.78 1.2 1.03 1.78 2.7 1.27 3.36.97.1-.75.4-1.27.73-1.56-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.41-5.27 5.69.41.36.78 1.07.78 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+            GitHub
+          </a>
+          <a class="btn btn--ghost" href="mailto:16kasapoglu16@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            Email
+          </a>
+        </div>
+        <div class="contact__social">
+          <a href="https://github.com/kasapdev" target="_blank" rel="noopener" class="social" aria-label="GitHub profile">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.3-1.7-1.3-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.78 1.2 1.78 1.2 1.03 1.78 2.7 1.27 3.36.97.1-.75.4-1.27.73-1.56-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.41-5.27 5.69.41.36.78 1.07.78 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="app-footer">
+  <div class="container footer__inner">
+    <p>© 2026 kasapdev · Built with HTML, CSS &amp; Vanilla JS · MIT Licensed</p>
+    <button class="btn btn--ghost btn--sm" id="backTop" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+      Back to top
+    </button>
+  </div>
+</footer>
+
+<button class="fab" id="fab" aria-label="Scroll back to top" hidden>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+</button>
+
+<!-- Shortcuts help modal -->
+<div class="modal-backdrop" id="helpModal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
+    <div class="row between center" style="margin-bottom:var(--space-4)">
+      <h3 id="helpTitle" style="margin:0">Keyboard Shortcuts</h3>
+      <button class="btn btn--icon btn--ghost" id="helpClose" aria-label="Close shortcuts help">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <ul class="shortcuts">
+      <li><span>Toggle dark / light theme</span> <kbd>T</kbd></li>
+      <li><span>Jump to Projects</span> <kbd>P</kbd></li>
+      <li><span>Jump to Contact</span> <kbd>C</kbd></li>
+      <li><span>Back to top</span> <kbd>G</kbd></li>
+      <li><span>Show this help</span> <kbd>?</kbd></li>
+      <li><span>Close dialogs</span> <kbd>Esc</kbd></li>
+    </ul>
+  </div>
+</div>
+
+<script src="assets/js/core.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
